@@ -1,3 +1,3 @@
 Welcome to the PSVRTest wiki!
 
- * [[USB Descriptor]]
+ * [[PSVR USB Descriptor]]
