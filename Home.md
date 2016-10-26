@@ -12,7 +12,8 @@ Welcome to the PSVRTest wiki!
    * http://doc.dl.playstation.net/doc/psvr-oss/morpheus_bridge.html
    * BOSCH BMI055
      * https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BMI055-DS000-08.pdf
-   * https://github.com/hrl7/node-psvr/
+   * node-psvr
+     * https://github.com/hrl7/node-psvr/
 
    * USB dump (Ellisys)
      * https://github.com/hrl7/node-psvr/issues
